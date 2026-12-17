@@ -1,7 +1,6 @@
 # lexotalin.github.io
-[![GitHub Pages](https://github.com)](https://github.io)
 
-Personal website hosted on GitHub Pages at **https://lexotalin.github.io/**.
+Hosted on GitHub Pages at **https://lexotalin.github.io/**.
 
 ## Tech Stack
 * **Frontend:** HTML5, CSS3 (Tailwind CSS), Vanilla JavaScript
