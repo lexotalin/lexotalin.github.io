@@ -1,0 +1,63 @@
+:root {
+  --bg: #FAFAFA;
+  --fg: #181626;
+  --fg-secondary: #625E82;
+  --border: #c5c1e0;
+  --icon: #625E82;
+  --card-bg: #F0F0F0;
+  --selection: #6858E0;
+  --selection-fg: #FFFFFF;
+  --accent: #6858E0;
+  --accent-fg: #5848CC;
+  --on-accent: #FFFFFF;
+  --control-border: #625E82;
+}
+.dark {
+  --bg: #0A0A0A;
+  --fg: #FFFFFF;
+  --fg-secondary: #9c97c9;
+  --border: #403c61;
+  --icon: #9c97c9;
+  --card-bg: #161616;
+  --selection: #897BF5;
+  --selection-fg: #0A0A0A;
+  --accent: #897BF5;
+  --accent-fg: #A398F7;
+  --on-accent: #000000;
+  --control-border: #9c97c9;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('./font/dm-sans-latin-wght-normal.woff2') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+.bg-bg {
+  background-color: var(--bg);
+}
+.text-fg {
+  color: var(--fg);
+}
+.text-fg-secondary {
+  color: var(--fg-secondary);
+}
+.text-outline {
+  -webkit-text-stroke: 1.5px var(--fg);
+  color: transparent;
+}
+.border-border\/40 {
+  border-color: color-mix(in srgb, var(--border) calc(.4 * 100%), transparent)
+}
+.border-border\/50 {
+  border-color: color-mix(in srgb, var(--border) calc(.5 * 100%), transparent)
+}

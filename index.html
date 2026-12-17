@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0 viewport-fit=cover" name="viewport"/>
+    <title>
+      Talin Apkarian · Frontend Architect
+    </title>
+    <meta content="Frontend Architect specializing in Design Systems, Data Visualization and modern Web Architecture. I make complex systems make sense through prototyping, gamification, documentation and governance." name="description"/>
+    <link href="https://lexotalin.github.io" rel="canonical"/>
+    <meta content="Your Page Title" property="og:title"/>
+    <meta content="A brief summary of your page content." property="og:description"/>
+    <meta content="https://lexotalin.github.io" property="og:url"/>
+    <meta content="website" property="og:type"/>
+    <meta content="summary" name="twitter:card"/>
+    <link as="font" crossorigin="" href="./font/dm-sans-latin-wght-normal.woff2" rel="preload" type="font/ttf"/>
+    <link href="style.css" rel="stylesheet"/>
+    <script defer="" src="script.js">
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
+    </script>
+    <style type="text/tailwindcss">
+      @custom-variant dark (&:where(.dark, .dark *));
+
+      @theme {
+        --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+      }
+    </style>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js">
+    </script>
+    <script>
+      if (localStorage.getItem('theme') === 'light') {
+        document.documentElement.classList.remove('dark');
+      } else {
+        document.documentElement.classList.add('dark');
+      }
+    </script>
+    <head>
+      <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23897BF5'/%3E%3C/svg%3E" rel="icon">
+      </link>
+    </head>
+  </head>
+</html>
+<body class="bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100 font-sans antialiased ">
+  <a class="sr-only bg-bg focus:not-sr-only focus:fixed focus:left-8 focus:top-4 focus:z-[100] focus:p-4 focus:text-fg" href="#main-content">
+    Skip to content
+  </a>
+  <nav aria-label="Main navigation" class="sticky top-0 z-50 w-full bg-bg px-4 pb-4 pt-4 sm:px-[30px] sm:pb-6 sm:pt-[30px]" id="top">
+    <div class="flex items-center justify-between gap-3">
+      <a aria-label="TA Talin Apkarian home" class="inline-flex shrink-0 items-center gap-[10px] transition-opacity hover:opacity-80" href="#top">
+        <span aria-hidden="true" class="inline-flex h-[36px] w-[36px] items-center justify-center rounded-[8px] font-display text-[12px] font-bold tracking-tight text-(--on-accent) bg-(--accent)">
+          TA
+        </span>
+        <span class="hidden font-display text-[15px] font-medium text-fg sm:inline">
+          Talin Apkarian
+        </span>
+      </a>
+      <div class="flex items-center gap-3 sm:gap-5">
+        <div class="hidden items-center gap-5 lg:flex">
+          <a class="font-display text-[14px] text-fg transition-opacity hover:opacity-70" href="#work">
+            Work
+          </a>
+          <a class="font-display text-[14px] text-fg transition-opacity hover:opacity-70" href="#approach">
+            Approach
+          </a>
+          <a class="font-display text-[14px] text-fg transition-opacity hover:opacity-70" href="#contact">
+            Contact
+          </a>
+        </div>
+        <button aria-label="Toggle dark mode" class="relative inline-flex items-center justify-center w-9 h-9 rounded-lg dark:border-neutral-800 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors cursor-pointer mr-4" id="theme-toggle" type="button">
+          <span class="absolute inline-flex transition-all duration-300 ease-out opacity-0 -rotate-60 scale-70 dark:opacity-100 dark:rotate-0 dark:scale-100 pointer-events-none">
+            <iconify-icon height="20" icon="streamline:brightness-1" width="20">
+            </iconify-icon>
+          </span>
+          <span class="absolute inline-flex transition-all duration-300 ease-out opacity-100 rotate-332 scale-95 dark:opacity-0 dark:rotate-210 dark:scale-70 pointer-events-none">
+            <iconify-icon height="20" icon="streamline:waning-cresent-moon" width="20">
+            </iconify-icon>
+          </span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <main id="main-content">
+    <section class="flex flex-col py-[72px]">
+      <div class="flex w-full flex-col gap-[24px] px-4 pb-[40px] pt-[20px] sm:px-[30px] sm:pb-[60px]">
+        <p class="text-[12px] font-medium uppercase tracking-[0.08em] text-(--accent-fg)">
+          Frontend Architect · Data Visualization · Design Systems
+        </p>
+        <h1 class="font-display text-[clamp(42px,7vw,72px)] break-words [overflow-wrap:anywhere] font-bold leading-[0.98] tracking-[-0.03em] text-fg">
+          <span class="block">
+            I make complex systems
+          </span>
+          <span class="block text-outline">
+            make sense.
+          </span>
+        </h1>
+        <p class="max-w-[720px] font-sans text-[18px] leading-[1.45] text-fg-secondary">
+          I focus at the intersection of
+          <span class="font-semibold text-fg">
+            human-computer interaction, data visualisation and computational arts.
+          </span>
+          I treat these fields as parallel lenses.
+        </p>
+        <div class="flex flex-wrap items-center gap-[12px]">
+          <a class="inline-flex items-center gap-1 rounded-full px-[18px] py-[10px] text-[14px] font-medium transition-opacity hover:opacity-80 text-(--on-accent) bg-(--accent)" href="#work">
+            Explore selected work
+            <svg aria-hidden="true" class="inline-block h-[1em] w-[1em] shrink-0 align-[-0.125em]" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+              <g transform="rotate(90 12 12)">
+                <path d="M5 12h14m-6-6 6 6-6 6">
+                </path>
+              </g>
+            </svg>
+          </a>
+          <a class="inline-flex items-center gap-1 rounded-full border border-fg/50 px-[18px] py-[10px] text-[14px] font-medium text-fg transition-opacity hover:opacity-70" href="https://www.linkedin.com/in/talin-apkarian-8a834410b" rel="noopener noreferrer" target="_blank">
+            LinkedIn
+            <svg aria-hidden="true" class="inline-block h-[1em] w-[1em] shrink-0 align-[-0.125em]" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+              <g transform="rotate(-45 12 12)">
+                <path d="M5 12h14m-6-6 6 6-6 6">
+                </path>
+              </g>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="border-y border-border/40 px-[30px] py-[40px]">
+      <div class="slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+        <div class="grid gap-[24px] sm:grid-cols-3">
+          <div class="flex flex-col gap-[6px]">
+            <span class="text-[42px] leading-none tracking-[-0.04em] text-fg">
+              20
+            </span>
+            <span class="max-w-[250px] text-[14px] leading-[1.4] text-fg-secondary">
+              years shipping digital products
+            </span>
+          </div>
+          <div class="flex flex-col gap-[6px]">
+            <span class="text-[42px] leading-none tracking-[-0.04em] text-fg">
+              4+
+            </span>
+            <span class="max-w-[250px] text-[14px] leading-[1.4] text-fg-secondary">
+              years focused on Design Systems
+            </span>
+          </div>
+          <div class="flex flex-col gap-[6px]">
+            <span class="text-[42px] leading-none tracking-[-0.04em] text-fg">
+              1
+            </span>
+            <span class="max-w-[250px] text-[14px] leading-[1.4] text-fg-secondary">
+              new workshop on Computational Arts
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="px-[30px] py-[90px]" id="work">
+      <div class="mb-[48px] max-w-[720px]">
+        <p class="mb-[12px] text-[12px] font-medium uppercase tracking-[0.08em] text-fg-secondary">
+          Selected work
+        </p>
+        <h2 class="font-display text-[clamp(32px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em] text-fg">
+          Recent
+          <br>
+            projects.
+          </br>
+        </h2>
+        <p class="mt-[16px] max-w-[560px] text-[16px] leading-[1.5] text-fg-secondary">
+          Hack the Box and Computational Arts research. Some details stay vague, but the numbers are real.
+        </p>
+      </div>
+      <div class="flex flex-col gap-[48px]">
+        <article class="grid gap-[24px] border-t border-border/40 pt-[32px] lg:grid-cols-[0.9fr_1.1fr]">
+          <div class="flex flex-col gap-[16px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+            <div class="flex flex-wrap items-center gap-[10px] text-[13px] text-fg-secondary">
+              <span class="font-medium uppercase tracking-[0.06em] text-fg">
+                Research
+              </span>
+              <span>
+                2027
+              </span>
+              <span class="rounded-full px-[10px] py-[3px] text-[11px] font-medium uppercase tracking-[0.04em] text-(--on-accent) bg-(--accent)">
+                COMPUTATIONAL ARTS
+              </span>
+            </div>
+            <span aria-hidden="true" class="text-[48px] leading-none text-fg-secondary">
+              01
+            </span>
+            <p class="text-[12px] uppercase tracking-[0.06em] text-fg-secondary">
+              EDUCATION · CODE · ART
+            </p>
+          </div>
+          <div class="flex flex-col gap-[18px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+            <h3 class="font-display text-[clamp(22px,3vw,32px)] font-semibold leading-[1.15] tracking-[-0.02em] text-fg">
+              Composing a Computational Arts Lab.
+            </h3>
+            <p class="max-w-[560px] text-[15px] leading-[1.55] text-fg-secondary">
+              Electric Ink: a hands-on computational arts workshop, where logic meets expression. Progressive modules cover interactive graphics, breathing typography and vector exports for physical pen plotter prints.
+            </p>
+            <div class="flex flex-wrap gap-[8px]">
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Generative Design
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Real-time Interaction
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Code as Medium
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Playground
+              </span>
+            </div>
+            <div class="flex flex-wrap gap-[16px] pt-[4px]">
+              <a class="text-[14px] font-medium text-fg underline-offset-4 hover:underline" href="#approach">
+                Read the approach
+              </a>
+              <a class="text-[14px] font-medium text-fg underline-offset-4 hover:underline" href="https://github.com/lexotalin/electric-ink" rel="noopener noreferrer" target="_blank">
+                View full case
+                <svg aria-hidden="true" class="inline-block h-[1em] w-[1em] shrink-0 align-[-0.125em]" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+                  <g transform="rotate(0 12 12)">
+                    <path d="M5 12h14m-6-6 6 6-6 6">
+                    </path>
+                  </g>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="grid gap-[24px] border-t border-border/40 pt-[32px] lg:grid-cols-[0.9fr_1.1fr]">
+          <div class="flex flex-col gap-[16px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+            <div class="flex flex-wrap items-center gap-[10px] text-[13px] text-fg-secondary">
+              <span class="font-medium uppercase tracking-[0.06em] text-fg">
+                HACK THE BOX
+              </span>
+              <span>
+                2026
+              </span>
+              <span class="rounded-full px-[10px] py-[3px] text-[11px] font-medium uppercase tracking-[0.04em] text-(--on-accent) bg-(--accent)">
+                Backstage
+              </span>
+            </div>
+            <span aria-hidden="true" class="text-[48px] leading-none text-fg-secondary">
+              02
+            </span>
+            <p class="text-[12px] uppercase tracking-[0.06em] text-fg-secondary">
+              SOFTWARE CATALOG · TECH RADAR · TOOLING
+            </p>
+          </div>
+          <div class="flex flex-col gap-[18px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+            <h3 class="font-display text-[clamp(22px,3vw,32px)] font-semibold leading-[1.15] tracking-[-0.02em] text-fg">
+              Mapping the Service Ecosystem.
+            </h3>
+            <p class="max-w-[560px] text-[15px] leading-[1.55] text-fg-secondary">
+              Gave the org one place to see what exists: every service, library, and application. Paired with a Tech Radar that shows what's current, what's drifting, and what version of what you're actually running.
+            </p>
+            <div class="flex flex-wrap gap-[8px]">
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Service Discovery
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Dependency Mapping
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Metadata-Driven
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Internal Developer Platform (IDP)
+              </span>
+            </div>
+            <div class="flex flex-wrap gap-[16px] pt-[4px]">
+              <a class="text-[14px] font-medium text-fg underline-offset-4 hover:underline" href="#approach">
+                Read the approach
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="grid gap-[24px] border-t border-border/40 pt-[32px] lg:grid-cols-[0.9fr_1.1fr]">
+          <div class="flex flex-col gap-[16px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+            <div class="flex flex-wrap items-center gap-[10px] text-[13px] text-fg-secondary">
+              <span class="font-medium uppercase tracking-[0.06em] text-fg">
+                HACK THE BOX
+              </span>
+              <span>
+                2024-25
+              </span>
+              <span class="rounded-full px-[10px] py-[3px] text-[11px] font-medium uppercase tracking-[0.04em] text-(--on-accent) bg-(--accent)">
+                DESIGN SYSTEM
+              </span>
+            </div>
+            <span aria-hidden="true" class="text-[48px] leading-none text-fg-secondary">
+              03
+            </span>
+            <p class="text-[12px] uppercase tracking-[0.06em] text-fg-secondary">
+              ARCHITECTURE · ADOPTION · GOVERNANCE
+            </p>
+          </div>
+          <div class="flex flex-col gap-[18px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+            <h3 class="font-display text-[clamp(22px,3vw,32px)] font-semibold leading-[1.15] tracking-[-0.02em] text-fg">
+              Building a Design System.
+            </h3>
+            <p class="max-w-[560px] text-[15px] leading-[1.55] text-fg-secondary">
+              Worked on the layer most people never see: tokens, components, patterns and the docs that explain them. When those are clear, teams build faster and AI stops guessing.
+            </p>
+            <div class="flex flex-wrap gap-[8px]">
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Shared Library
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Multi-team adoption
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Documentation
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Usage Metrics
+              </span>
+            </div>
+            <div class="flex flex-wrap gap-[16px] pt-[4px]">
+              <a class="text-[14px] font-medium text-fg underline-offset-4 hover:underline" href="#approach">
+                Read the approach
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="grid gap-[24px] border-t border-border/40 pt-[32px] lg:grid-cols-[0.9fr_1.1fr]">
+          <div class="flex flex-col gap-[16px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+            <div class="flex flex-wrap items-center gap-[10px] text-[13px] text-fg-secondary">
+              <span class="font-medium uppercase tracking-[0.06em] text-fg">
+                HACK THE BOX
+              </span>
+              <span>
+                2019-2023
+              </span>
+              <span class="rounded-full px-[10px] py-[3px] text-[11px] font-medium uppercase tracking-[0.04em] text-(--on-accent) bg-(--accent)">
+                WEB APPLICATIONS
+              </span>
+            </div>
+            <span aria-hidden="true" class="text-[48px] leading-none text-fg-secondary">
+              04
+            </span>
+            <p class="text-[12px] uppercase tracking-[0.06em] text-fg-secondary">
+              GAMIFICATION · UX · ACCESSIBILITY
+            </p>
+          </div>
+          <div class="flex flex-col gap-[18px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+            <h3 class="font-display text-[clamp(22px,3vw,32px)] font-semibold leading-[1.15] tracking-[-0.02em] text-fg">
+              Crafting Gamified Experiences.
+            </h3>
+            <p class="max-w-[560px] text-[15px] leading-[1.55] text-fg-secondary">
+              Part of the team behind a product that scaled consistently, with a community that grew more devoted with each release. One of the most rewarding and fun experiences I've had in product work.
+            </p>
+            <div class="flex flex-wrap gap-[8px]">
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Design-code alignment
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Scalability
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                CI/CD
+              </span>
+              <span class="rounded-full border border-border/50 px-[12px] py-[5px] text-[12px] text-fg">
+                Foundations
+              </span>
+            </div>
+            <div class="flex flex-wrap gap-[16px] pt-[4px]">
+              <a class="text-[14px] font-medium text-fg underline-offset-4 hover:underline" href="#approach">
+                Read the approach
+              </a>
+              <a class="text-[14px] font-medium text-fg underline-offset-4 hover:underline" href="/work/pearson-design-system">
+                View full case
+                <svg aria-hidden="true" class="inline-block h-[1em] w-[1em] shrink-0 align-[-0.125em]" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+                  <g transform="rotate(0 12 12)">
+                    <path d="M5 12h14m-6-6 6 6-6 6">
+                    </path>
+                  </g>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="px-[30px] py-[90px]" id="approach">
+      <div class="mb-[48px] max-w-[720px]">
+        <p class="mb-[12px] text-[12px] font-medium uppercase tracking-[0.08em] text-fg-secondary">
+          How I work
+        </p>
+        <h2 class="font-display text-[clamp(32px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em] text-fg">
+          What I do on
+          <br>
+            every project.
+          </br>
+        </h2>
+        <p class="mt-[16px] max-w-[560px] text-[16px] leading-[1.5] text-fg-secondary">
+          Few habits that have held up across different teams and systems.
+        </p>
+      </div>
+      <div class="grid gap-[20px] md:grid-cols-2 xl:grid-cols-3">
+        <article class="flex flex-col gap-[12px] border-t border-border/40 pt-[20px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+          <p class="text-[12px] uppercase tracking-[0.08em] text-fg-secondary">
+            01
+              /
+              Structure
+          </p>
+          <h3 class="font-display text-[20px] font-semibold leading-[1.25] tracking-[-0.02em] text-fg">
+            Make it obvious where things belong.
+          </h3>
+          <p class="text-[14px] leading-[1.5] text-fg-secondary">
+            Foundation, component, pattern or template. If a team can't tell which one they're looking at, they'll end up building their own.
+          </p>
+        </article>
+        <article class="flex flex-col gap-[12px] border-t border-border/40 pt-[20px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+          <p class="text-[12px] uppercase tracking-[0.08em] text-fg-secondary">
+            02
+              /
+              Accessibility
+          </p>
+          <h3 class="font-display text-[20px] font-semibold leading-[1.25] tracking-[-0.02em] text-fg">
+            Put accessibility in the foundations.
+          </h3>
+          <p class="text-[14px] leading-[1.5] text-fg-secondary">
+            When accessibility is established within the components and contrast pairs are defined at the token level, a lot of accessibility issues never get created in the first place.
+          </p>
+        </article>
+        <article class="flex flex-col gap-[12px] border-t border-border/40 pt-[20px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+          <p class="text-[12px] uppercase tracking-[0.08em] text-fg-secondary">
+            03
+              /
+              Adoption
+          </p>
+          <h3 class="font-display text-[20px] font-semibold leading-[1.25] tracking-[-0.02em] text-fg">
+            Give teams more than one way in.
+          </h3>
+          <p class="text-[14px] leading-[1.5] text-fg-secondary">
+            Some products could take the full Toolkit and some could only update their tokens. Both counted as progress.
+          </p>
+        </article>
+        <article class="flex flex-col gap-[12px] border-t border-border/40 pt-[20px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+          <p class="text-[12px] uppercase tracking-[0.08em] text-fg-secondary">
+            04
+              /
+              Code
+          </p>
+          <h3 class="font-display text-[20px] font-semibold leading-[1.25] tracking-[-0.02em] text-fg">
+            Own client-side Security.
+          </h3>
+          <p class="text-[14px] leading-[1.5] text-fg-secondary">
+            I make sure frontend isn't exposing users via XSS, unsafe HTML, third-party scripts, auth leaks, or dependency risks.
+          </p>
+        </article>
+        <article class="flex flex-col gap-[12px] border-t border-border/40 pt-[20px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+          <p class="text-[12px] uppercase tracking-[0.08em] text-fg-secondary">
+            05
+              /
+              UX
+          </p>
+          <h3 class="font-display text-[20px] font-semibold leading-[1.25] tracking-[-0.02em] text-fg">
+            Fast feels better than fancy.
+          </h3>
+          <p class="text-[14px] leading-[1.5] text-fg-secondary">
+            Bring minimalism and clarity together. Make every interaction feel natural and intuitive.
+          </p>
+        </article>
+        <article class="flex flex-col gap-[12px] border-t border-border/40 pt-[20px] slide-up-section translate-y-4 transition-transform duration-700 ease-out">
+          <p class="text-[12px] uppercase tracking-[0.08em] text-fg-secondary">
+            06
+              /
+              AI
+          </p>
+          <h3 class="font-display text-[20px] font-semibold leading-[1.25] tracking-[-0.02em] text-fg">
+            Write docs an AI can follow.
+          </h3>
+          <p class="text-[14px] leading-[1.5] text-fg-secondary">
+            This way the same prompts give much better results. People benefit too.
+          </p>
+        </article>
+      </div>
+    </section>
+    <footer class="border-t border-border/40 px-[30px] py-[80px]" id="contact">
+      <div class="flex flex-col gap-[40px] lg:flex-row lg:items-end lg:justify-between">
+        <div class="flex flex-col gap-[20px]">
+          <h2 class="font-display text-[clamp(32px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em] text-fg">
+            Working on
+            <br>
+              an initiative?
+            </br>
+          </h2>
+          <div class="flex flex-wrap gap-[16px]">
+            <a class="text-[16px] text-fg underline underline-offset-4 transition-opacity hover:opacity-70" href="https://www.linkedin.com/in/talin-apkarian-8a834410b" rel="noopener noreferrer" target="_blank">
+              LinkedIn
+              <svg aria-hidden="true" class="inline-block h-[1em] w-[1em] shrink-0 align-[-0.125em]" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+                <g transform="rotate(-45 12 12)">
+                  <path d="M5 12h14m-6-6 6 6-6 6">
+                  </path>
+                </g>
+              </svg>
+            </a>
+            <a class="text-[16px] text-fg underline underline-offset-4 transition-opacity hover:opacity-70" href="mailto:lexotalin@gmail.com">
+              Email
+              <svg aria-hidden="true" class="inline-block h-[1em] w-[1em] shrink-0 align-[-0.125em]" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+                <g transform="rotate(-45 12 12)">
+                  <path d="M5 12h14m-6-6 6 6-6 6">
+                  </path>
+                </g>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="text-[14px] leading-[1.5] text-fg-secondary lg:text-right">
+          <p class="text-fg">
+            Talin Apkarian
+          </p>
+          <p>
+            Based in Athens. Open to senior and research work.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </main>
+</body>
